@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Rodina Mohammed 👋
 
-<!--
-**RodinaMohamed645/RodinaMohamed645** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Junior .NET Developer | Computer Engineering Graduate
 
-Here are some ideas to get you started:
+I'm a Computer Engineering graduate passionate about Backend Development and building scalable web applications using .NET technologies. I enjoy learning new technologies, solving problems, and improving my development skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills
+
+**Programming Languages**
+- C#
+- C++
+- JavaScript
+- TypeScript
+
+**.NET & Backend Development**
+- .NET / .NET Core
+- ASP.NET Core
+- ASP.NET Core Web API
+- ASP.NET Core MVC
+- Entity Framework Core
+- LINQ
+- ADO.NET
+- RESTful APIs
+**Database**
+- SQL Server
+- 
+**Frontend Development**
+- HTML5
+- CSS3
+- Bootstrap
+- Angular
+
+### 📫 Connect With Me
+- LinkedIn: [https://www.linkedin.com/in/rodinamohammed36]
+
+
+---
+
+⭐ Always learning, building, and growing as a developer!
